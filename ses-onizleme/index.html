@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fffaf1">
+  <meta name="color-scheme" content="light dark">
+  <title>Dinleme ve konuşma · Habibi Arapça</title>
+  <link rel="icon" href="../assets/simge.webp">
+  <link rel="stylesheet" href="onizleme.css">
+  <script src="onizleme.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M8 4.8v14.4l12-7.2L8 4.8Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></symbol>
+  <symbol id="back" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<header>
+ <a href="../" class="brand"><img src="../assets/simge.webp" width="38" height="38" alt=""><span>Habibi <b>Arapça</b></span></a>
+ <span class="label">Önizleme</span>
+</header>
+<main>
+ <h1>Dinleme ve konuşma</h1>
+ <nav aria-label="Önizleme bölümleri">
+   <a href="#sesler" id="sounds-tab" aria-current="page">Sesler <span>190</span></a>
+   <a href="#ekranlar" id="gallery-tab">Ekranlar <span>20</span></a>
+ </nav>
+ <div class="content">
+  <section id="sesler" aria-label="Ders kayıtları">
+   <label class="enhance" for="group">Ses grubu</label>
+   <select class="enhance" id="group"><optgroup label="Sesleri ayır"><option value="0">Kalın ve ince k</option><option value="1">İnce ve kalın t</option><option value="2">İnce ve kalın s</option><option value="3">Nefesli ve hırıltılı h</option><option value="4">Hemze ve ayın</option><option value="5">Peltek s ve s</option><option value="6">Peltek z, z ve kalın z</option><option value="7">İnce ve kalın d</option><option value="8">Hafif ve derin h</option><option value="9">Sesli ve sessiz hırıltı</option><option value="10">Kısa ve uzun ünlü</option><option value="11">Tek ve şeddeli ses</option></optgroup><optgroup label="Harfler ve cümleler"><option value="12">Heceler</option><option value="13">Harf adları</option><option value="14">Okuma örnekleri</option><option value="15">Ses çiftleri</option><option value="16">Cümleler ve otobüs anonsu</option><option value="17">Ders tekrarları</option></optgroup></select>
+   <div class="deck">
+    <div class="controls">
+     <button type="button" class="enhance prev" aria-label="Önceki ses" id="prev"><svg aria-hidden="true"><use href="#back"/></svg></button>
+     <div id="caption" aria-live="polite"><bdi lang="ar" dir="rtl">قَلْبٌ</bdi><small>kalp</small></div>
+     <button type="button" class="enhance next" aria-label="Sonraki ses" id="next"><svg aria-hidden="true"><use href="#back"/></svg></button>
+    </div>
+    <audio controls preload="none" id="player" aria-label="Seçilen kaydı dinle" src="ses/001.mp3"></audio>
+    <div class="under"><span id="index" aria-live="polite"></span><a id="direct" href="ses/001.mp3">Kaydı ayrı aç ↗</a></div>
+    <p role="alert" id="issue" hidden></p>
+   </div>
+   <div id="collection"><section><h2>Kalın ve ince k</h2><div class="tiles">
+<a class="clip" href="ses/001.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قَلْبٌ</bdi><small>kalp</small></span></a>
+<a class="clip" href="ses/002.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَلْبٌ</bdi><small>köpek</small></span></a>
+<a class="clip" href="ses/003.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قَالَ</bdi><small>dedi</small></span></a>
+<a class="clip" href="ses/004.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَالَ</bdi><small>ölçtü</small></span></a>
+<a class="clip" href="ses/005.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قُلْ</bdi><small>söyle</small></span></a>
+<a class="clip" href="ses/006.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كُلْ</bdi><small>ye</small></span></a>
+<a class="clip" href="ses/007.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">شَقَّ</bdi><small>yardı</small></span></a>
+<a class="clip" href="ses/008.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">شَكَّ</bdi><small>şüphelendi</small></span></a>
+</div></section>
+<section><h2>İnce ve kalın t</h2><div class="tiles">
+<a class="clip" href="ses/009.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">تِينٌ</bdi><small>incir</small></span></a>
+<a class="clip" href="ses/010.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">طِينٌ</bdi><small>çamur</small></span></a>
+<a class="clip" href="ses/011.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَمْتَارٌ</bdi><small>metreler</small></span></a>
+<a class="clip" href="ses/012.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَمْطَارٌ</bdi><small>yağmurlar</small></span></a>
+<a class="clip" href="ses/013.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَتْرٌ</bdi><small>örtme</small></span></a>
+<a class="clip" href="ses/014.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَطْرٌ</bdi><small>satır</small></span></a>
+<a class="clip" href="ses/015.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">تَابَ</bdi><small>tövbe etti</small></span></a>
+<a class="clip" href="ses/016.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">طَابَ</bdi><small>hoş oldu</small></span></a>
+</div></section>
+<section><h2>İnce ve kalın s</h2><div class="tiles">
+<a class="clip" href="ses/017.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَيْفٌ</bdi><small>kılıç</small></span></a>
+<a class="clip" href="ses/018.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">صَيْفٌ</bdi><small>yaz</small></span></a>
+<a class="clip" href="ses/019.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سُورَةٌ</bdi><small>sure</small></span></a>
+<a class="clip" href="ses/020.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">صُورَةٌ</bdi><small>resim</small></span></a>
+<a class="clip" href="ses/021.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَسِيرٌ</bdi><small>zor</small></span></a>
+<a class="clip" href="ses/022.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَصِيرٌ</bdi><small>meyve suyu</small></span></a>
+<a class="clip" href="ses/023.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَارَ</bdi><small>yürüdü</small></span></a>
+<a class="clip" href="ses/024.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">صَارَ</bdi><small>oldu</small></span></a>
+</div></section>
+<section><h2>Nefesli ve hırıltılı h</h2><div class="tiles">
+<a class="clip" href="ses/025.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَالٌ</bdi><small>durum</small></span></a>
+<a class="clip" href="ses/026.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَالٌ</bdi><small>dayı</small></span></a>
+<a class="clip" href="ses/027.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">نَحْلٌ</bdi><small>arılar</small></span></a>
+<a class="clip" href="ses/028.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">نَخْلٌ</bdi><small>hurma ağaçları</small></span></a>
+<a class="clip" href="ses/029.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَدٌّ</bdi><small>sınır</small></span></a>
+<a class="clip" href="ses/030.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَدٌّ</bdi><small>yanak</small></span></a>
+<a class="clip" href="ses/031.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَلٌّ</bdi><small>çözüm</small></span></a>
+<a class="clip" href="ses/032.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَلٌّ</bdi><small>sirke</small></span></a>
+</div></section>
+<section><h2>Hemze ve ayın</h2><div class="tiles">
+<a class="clip" href="ses/033.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَمَلٌ</bdi><small>umut</small></span></a>
+<a class="clip" href="ses/034.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَمَلٌ</bdi><small>iş</small></span></a>
+<a class="clip" href="ses/035.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَلَمٌ</bdi><small>acı</small></span></a>
+<a class="clip" href="ses/036.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَلَمٌ</bdi><small>bayrak</small></span></a>
+<a class="clip" href="ses/037.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَرْضٌ</bdi><small>yer, toprak</small></span></a>
+<a class="clip" href="ses/038.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَرْضٌ</bdi><small>sunum</small></span></a>
+<a class="clip" href="ses/039.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">إِبْرَةٌ</bdi><small>iğne</small></span></a>
+<a class="clip" href="ses/040.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عِبْرَةٌ</bdi><small>ibret</small></span></a>
+</div></section>
+<section><h2>Peltek s ve s</h2><div class="tiles">
+<a class="clip" href="ses/041.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ثَمِينٌ</bdi><small>değerli</small></span></a>
+<a class="clip" href="ses/042.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَمِينٌ</bdi><small>şişman</small></span></a>
+<a class="clip" href="ses/043.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ثَارَ</bdi><small>ayaklandı</small></span></a>
+<a class="clip" href="ses/044.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَرَثَ</bdi><small>toprağı sürdü</small></span></a>
+<a class="clip" href="ses/045.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَرَسَ</bdi><small>korudu</small></span></a>
+<a class="clip" href="ses/046.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">لَبِثَ</bdi><small>kaldı</small></span></a>
+<a class="clip" href="ses/047.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">لَبِسَ</bdi><small>giydi</small></span></a>
+<a class="clip" href="ses/048.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ذَلَّ</bdi><small>boyun eğdi</small></span></a>
+</div></section>
+<section><h2>Peltek z, z ve kalın z</h2><div class="tiles">
+<a class="clip" href="ses/049.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">زَلَّ</bdi><small>ayağı kaydı</small></span></a>
+<a class="clip" href="ses/050.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ظَلَّ</bdi><small>öyle kaldı</small></span></a>
+<a class="clip" href="ses/051.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ذَكِيٌّ</bdi><small>zeki</small></span></a>
+<a class="clip" href="ses/052.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">زَكِيٌّ</bdi><small>temiz</small></span></a>
+<a class="clip" href="ses/053.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">زَهْرٌ</bdi><small>çiçekler</small></span></a>
+<a class="clip" href="ses/054.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ظَهْرٌ</bdi><small>sırt</small></span></a>
+<a class="clip" href="ses/055.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">نَذِيرٌ</bdi><small>uyaran</small></span></a>
+<a class="clip" href="ses/056.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">نَظِيرٌ</bdi><small>benzer</small></span></a>
+</div></section>
+<section><h2>İnce ve kalın d</h2><div class="tiles">
+<a class="clip" href="ses/057.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دَرْبٌ</bdi><small>yol</small></span></a>
+<a class="clip" href="ses/058.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ضَرْبٌ</bdi><small>vurma</small></span></a>
+<a class="clip" href="ses/059.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دَلَّ</bdi><small>yol gösterdi</small></span></a>
+<a class="clip" href="ses/060.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ضَلَّ</bdi><small>yolunu şaşırdı</small></span></a>
+<a class="clip" href="ses/061.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَدَّ</bdi><small>saydı</small></span></a>
+<a class="clip" href="ses/062.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَضَّ</bdi><small>ısırdı</small></span></a>
+<a class="clip" href="ses/063.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">رَكَدَ</bdi><small>duruldu</small></span></a>
+<a class="clip" href="ses/064.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">رَكَضَ</bdi><small>koştu</small></span></a>
+</div></section>
+<section><h2>Hafif ve derin h</h2><div class="tiles">
+<a class="clip" href="ses/065.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">فَهْمٌ</bdi><small>anlama</small></span></a>
+<a class="clip" href="ses/066.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">فَحْمٌ</bdi><small>kömür</small></span></a>
+<a class="clip" href="ses/067.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">هَرَمٌ</bdi><small>piramit</small></span></a>
+<a class="clip" href="ses/068.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَرَمٌ</bdi><small>kutsal alan</small></span></a>
+<a class="clip" href="ses/069.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">هَدَّدَ</bdi><small>tehdit etti</small></span></a>
+<a class="clip" href="ses/070.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَدَّدَ</bdi><small>belirledi</small></span></a>
+<a class="clip" href="ses/071.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">هَوَى</bdi><small>düştü</small></span></a>
+<a class="clip" href="ses/072.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَوَى</bdi><small>içerdi</small></span></a>
+</div></section>
+<section><h2>Sesli ve sessiz hırıltı</h2><div class="tiles">
+<a class="clip" href="ses/073.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غَالٍ</bdi><small>pahalı</small></span></a>
+<a class="clip" href="ses/074.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَالٍ</bdi><small>boş</small></span></a>
+<a class="clip" href="ses/075.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غِلَافٌ</bdi><small>kapak</small></span></a>
+<a class="clip" href="ses/076.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خِلَافٌ</bdi><small>anlaşmazlık</small></span></a>
+<a class="clip" href="ses/077.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غَابَ</bdi><small>ortada yoktu</small></span></a>
+<a class="clip" href="ses/078.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَابَ</bdi><small>umduğunu bulamadı</small></span></a>
+<a class="clip" href="ses/079.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غَيْرٌ</bdi><small>başka</small></span></a>
+<a class="clip" href="ses/080.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَيْرٌ</bdi><small>iyilik</small></span></a>
+</div></section>
+<section><h2>Kısa ve uzun ünlü</h2><div class="tiles">
+<a class="clip" href="ses/081.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مَطَرٌ</bdi><small>yağmur</small></span></a>
+<a class="clip" href="ses/082.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مَطَارٌ</bdi><small>havalimanı</small></span></a>
+<a class="clip" href="ses/083.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">جَمَلٌ</bdi><small>deve</small></span></a>
+<a class="clip" href="ses/084.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">جَمَالٌ</bdi><small>güzellik</small></span></a>
+<a class="clip" href="ses/036.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَلَمٌ</bdi><small>bayrak</small></span></a>
+<a class="clip" href="ses/085.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَالَمٌ</bdi><small>dünya</small></span></a>
+<a class="clip" href="ses/086.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَتَبَ</bdi><small>yazdı</small></span></a>
+<a class="clip" href="ses/087.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَاتَبَ</bdi><small>yazıştı</small></span></a>
+</div></section>
+<section><h2>Tek ve şeddeli ses</h2><div class="tiles">
+<a class="clip" href="ses/088.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَمَامٌ</bdi><small>güvercinler</small></span></a>
+<a class="clip" href="ses/089.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَمَّامٌ</bdi><small>banyo</small></span></a>
+<a class="clip" href="ses/090.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دَرَسَ</bdi><small>ders çalıştı</small></span></a>
+<a class="clip" href="ses/091.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دَرَّسَ</bdi><small>ders verdi</small></span></a>
+<a class="clip" href="ses/092.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَسَرَ</bdi><small>kırdı</small></span></a>
+<a class="clip" href="ses/093.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَسَّرَ</bdi><small>parçaladı</small></span></a>
+<a class="clip" href="ses/094.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ذَكَرَ</bdi><small>andı</small></span></a>
+<a class="clip" href="ses/095.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ذَكَّرَ</bdi><small>hatırlattı</small></span></a>
+</div></section>
+<section><h2>Heceler</h2><div class="tiles">
+<a class="clip" href="ses/096.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">آ</bdi></span></a>
+<a class="clip" href="ses/097.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بَا</bdi></span></a>
+<a class="clip" href="ses/098.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">تَا</bdi></span></a>
+<a class="clip" href="ses/099.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ثَا</bdi></span></a>
+<a class="clip" href="ses/100.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">جَا</bdi></span></a>
+<a class="clip" href="ses/101.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَا</bdi></span></a>
+<a class="clip" href="ses/102.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَا</bdi></span></a>
+<a class="clip" href="ses/103.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دَا</bdi></span></a>
+<a class="clip" href="ses/104.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ذَا</bdi></span></a>
+<a class="clip" href="ses/105.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">رَا</bdi></span></a>
+<a class="clip" href="ses/106.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">زَا</bdi></span></a>
+<a class="clip" href="ses/107.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَا</bdi></span></a>
+<a class="clip" href="ses/108.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">شَا</bdi></span></a>
+<a class="clip" href="ses/109.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">صَا</bdi></span></a>
+<a class="clip" href="ses/110.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ضَا</bdi></span></a>
+<a class="clip" href="ses/111.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">طَا</bdi></span></a>
+<a class="clip" href="ses/112.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ظَا</bdi></span></a>
+<a class="clip" href="ses/113.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَا</bdi></span></a>
+<a class="clip" href="ses/114.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غَا</bdi></span></a>
+<a class="clip" href="ses/115.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">فَا</bdi></span></a>
+<a class="clip" href="ses/116.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قَا</bdi></span></a>
+<a class="clip" href="ses/117.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَا</bdi></span></a>
+<a class="clip" href="ses/118.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">لَا</bdi></span></a>
+<a class="clip" href="ses/119.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مَا</bdi></span></a>
+<a class="clip" href="ses/120.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">نَا</bdi></span></a>
+<a class="clip" href="ses/121.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">هَا</bdi></span></a>
+<a class="clip" href="ses/122.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">وَا</bdi></span></a>
+<a class="clip" href="ses/123.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">يَا</bdi></span></a>
+</div></section>
+<section><h2>Harf adları</h2><div class="tiles">
+<a class="clip" href="ses/124.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَلِف</bdi></span></a>
+<a class="clip" href="ses/125.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بَاء</bdi></span></a>
+<a class="clip" href="ses/126.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">تَاء</bdi></span></a>
+<a class="clip" href="ses/127.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ثَاء</bdi></span></a>
+<a class="clip" href="ses/128.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">جِيم</bdi></span></a>
+<a class="clip" href="ses/129.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَاء</bdi></span></a>
+<a class="clip" href="ses/130.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَاء</bdi></span></a>
+<a class="clip" href="ses/131.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دَال</bdi></span></a>
+<a class="clip" href="ses/132.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ذَال</bdi></span></a>
+<a class="clip" href="ses/133.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">رَاء</bdi></span></a>
+<a class="clip" href="ses/134.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">زَاي</bdi></span></a>
+<a class="clip" href="ses/135.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سِين</bdi></span></a>
+<a class="clip" href="ses/136.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">شِين</bdi></span></a>
+<a class="clip" href="ses/137.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">صَاد</bdi></span></a>
+<a class="clip" href="ses/138.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ضَاد</bdi></span></a>
+<a class="clip" href="ses/139.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">طَاء</bdi></span></a>
+<a class="clip" href="ses/140.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ظَاء</bdi></span></a>
+<a class="clip" href="ses/141.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَيْن</bdi></span></a>
+<a class="clip" href="ses/142.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غَيْن</bdi></span></a>
+<a class="clip" href="ses/143.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">فَاء</bdi></span></a>
+<a class="clip" href="ses/144.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قَاف</bdi></span></a>
+<a class="clip" href="ses/145.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كَاف</bdi></span></a>
+<a class="clip" href="ses/146.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">لَام</bdi></span></a>
+<a class="clip" href="ses/147.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مِيم</bdi></span></a>
+<a class="clip" href="ses/148.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">نُون</bdi></span></a>
+<a class="clip" href="ses/149.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">هَاء</bdi></span></a>
+<a class="clip" href="ses/150.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">وَاو</bdi></span></a>
+<a class="clip" href="ses/151.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">يَاء</bdi></span></a>
+</div></section>
+<section><h2>Okuma örnekleri</h2><div class="tiles">
+<a class="clip" href="ses/152.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بَ</bdi></span></a>
+<a class="clip" href="ses/153.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بِ</bdi></span></a>
+<a class="clip" href="ses/154.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بُ</bdi></span></a>
+<a class="clip" href="ses/155.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَبْ</bdi></span></a>
+<a class="clip" href="ses/156.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">رَبّ</bdi></span></a>
+<a class="clip" href="ses/157.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كِتَابٌ</bdi></span></a>
+<a class="clip" href="ses/158.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَاعَة</bdi></span></a>
+<a class="clip" href="ses/159.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مُ</bdi></span></a>
+<a class="clip" href="ses/160.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">دِ</bdi></span></a>
+<a class="clip" href="ses/161.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بِي</bdi></span></a>
+<a class="clip" href="ses/162.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مُوسَى</bdi></span></a>
+<a class="clip" href="ses/163.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بَيْت</bdi></span></a>
+</div></section>
+<section><h2>Ses çiftleri</h2><div class="tiles">
+<a class="clip" href="ses/164.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">حَا هَا</bdi></span></a>
+<a class="clip" href="ses/165.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">خَا كَا</bdi></span></a>
+<a class="clip" href="ses/166.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَا آ</bdi></span></a>
+<a class="clip" href="ses/167.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">غَا خَا</bdi></span></a>
+<a class="clip" href="ses/168.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قَا كَا</bdi></span></a>
+<a class="clip" href="ses/169.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">صَا سَا</bdi></span></a>
+<a class="clip" href="ses/170.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ضَا دَا</bdi></span></a>
+<a class="clip" href="ses/171.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">طَا تَا</bdi></span></a>
+<a class="clip" href="ses/172.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">ظَا ذَا</bdi></span></a>
+</div></section>
+<section class="lines"><h2>Cümleler ve otobüs anonsu</h2><div class="tiles">
+<a class="clip" href="ses/173.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَنَا مُبْتَدِئٌ فِي اللُّغَةِ الْعَرَبِيَّةِ</bdi></span></a>
+<a class="clip" href="ses/174.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">التَّارِيخُ مَادَّةٌ مُمْتِعَةٌ</bdi></span></a>
+<a class="clip" href="ses/175.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">الطُّلَّابُ الَّذِينَ حَضَرُوا الدَّرْسَ فَهِمُوا السُّؤَالَ</bdi></span></a>
+<a class="clip" href="ses/176.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">بَقِيَ مَعِي ثَلَاثَةُ دَنَانِيرَ</bdi></span></a>
+<a class="clip" href="ses/177.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">سَأَنْتَظِرُ حَتَّى يَصِلَ الْمُدِيرُ</bdi></span></a>
+<a class="clip" href="ses/178.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عَادَ الشَّاعِرُ مَشْهُورًا</bdi></span></a>
+<a class="clip" href="ses/179.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">كُنْتُ مُتْعَبًا أَمْسِ</bdi></span></a>
+<a class="clip" href="ses/180.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مَا زَالَ النَّاسُ يَتَذَكَّرُونَنَا</bdi></span></a>
+<a class="clip" href="ses/181.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">هٰذِهِ هِيَ الْحَقِيبَةُ الَّتِي وَجَدْتُهَا</bdi></span></a>
+<a class="clip" href="ses/182.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أُرِيدُ كُسْكُسًا بِالْخُضَارِ</bdi></span></a>
+<a class="clip" href="ses/183.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">السُّيَّاحُ الَّذِينَ جَاؤُوا مِنْ تُرْكِيَا يَسْكُنُونَ فِي هٰذَا الْفُنْدُقِ</bdi></span></a>
+<a class="clip" href="ses/184.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">عِنْدِي خِبْرَةُ خَمْسِ سَنَوَاتٍ</bdi></span></a>
+<a class="clip" href="ses/185.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">قَبْلَ سَنَوَاتٍ كَانَتْ هٰذِهِ الْمَدِينَةُ قَرْيَةً</bdi></span></a>
+<a class="clip" href="ses/186.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">الْحَافِلَةُ الْمُبَاشِرَةُ غَادَرَتْ. يُمْكِنُكَ رُكُوبُ الْحَافِلَةِ رَقْمِ خَمْسَةٍ ثُمَّ الْمَشْيُ عَشْرَ دَقَائِقَ.</bdi></span></a>
+</div></section>
+<section class="lines"><h2>Ders tekrarları</h2><div class="tiles">
+<a class="clip" href="ses/187.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مُوحِل</bdi><small>çamurlu</small></span></a>
+<a class="clip" href="ses/188.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">أَطْيَبُ تَمَنِّيَاتِي</bdi><small>en güzel dileklerim</small></span></a>
+<a class="clip" href="ses/189.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">الْمِسَاحَةُ الشَّخْصِيَّةُ</bdi><small>kişisel alan</small></span></a>
+<a class="clip" href="ses/190.mp3"><svg aria-hidden="true"><use href="#play"/></svg><span><bdi lang="ar" dir="rtl">مُتْعَب</bdi><small>yorgun</small></span></a>
+</div></section></div>
+  </section>
+  <section id="ekranlar" aria-label="Uygulama ekranlarının görüntüleri">
+   <label for="screen" class="enhance">Ekran seç</label>
+   <select id="screen" class="enhance"><option value="0">İki sesi karşılaştır</option><option value="1">Seçtiğin ve duyduğun</option><option value="2">Konuşmada ses farkı</option><option value="3">Harfi dinle</option><option value="4">Harfleri karşılaştır</option><option value="5">Kendini dinle</option><option value="6">Kayıt örneği</option><option value="7">Kaydı örnekle karşılaştır</option><option value="8">Tur özeti</option><option value="9">Ses grupları</option></select>
+   <div class="toolbar enhance">
+    <button type="button" class="prev" id="previous-screen" aria-label="Önceki ekran"><svg aria-hidden="true"><use href="#back"/></svg></button>
+    <button type="button" aria-pressed="true" id="light">Gündüz</button>
+    <button type="button" aria-pressed="false" id="dark">Gece</button>
+    <button type="button" class="next" id="next-screen" aria-label="Sonraki ekran"><svg aria-hidden="true"><use href="#back"/></svg></button>
+   </div>
+   <div class="shot"><a href="ekran/01-gunduz.png" id="full"><img src="ekran/01-gunduz.png" id="image" alt="İki sesi karşılaştır · Gündüz" width="540" height="1140" loading="lazy"></a></div>
+   <div class="under enhance"><span id="count" aria-live="polite">1 / 10</span><a href="ekran/01-gunduz.png" id="expand">Görseli büyüt ↗</a></div>
+   <p class="note">Bunlar uygulamanın ekran görüntüleridir. Bu sayfa mikrofonunu kullanmaz.</p>
+   <details id="links"><summary>Tüm ekranları aç</summary><ul><li><a href="ekran/01-gunduz.png">İki sesi karşılaştır · Gündüz</a></li><li><a href="ekran/01-gece.png">İki sesi karşılaştır · Gece</a></li><li><a href="ekran/02-gunduz.png">Seçtiğin ve duyduğun · Gündüz</a></li><li><a href="ekran/02-gece.png">Seçtiğin ve duyduğun · Gece</a></li><li><a href="ekran/03-gunduz.png">Konuşmada ses farkı · Gündüz</a></li><li><a href="ekran/03-gece.png">Konuşmada ses farkı · Gece</a></li><li><a href="ekran/04-gunduz.png">Harfi dinle · Gündüz</a></li><li><a href="ekran/04-gece.png">Harfi dinle · Gece</a></li><li><a href="ekran/05-gunduz.png">Harfleri karşılaştır · Gündüz</a></li><li><a href="ekran/05-gece.png">Harfleri karşılaştır · Gece</a></li><li><a href="ekran/06-gunduz.png">Kendini dinle · Gündüz</a></li><li><a href="ekran/06-gece.png">Kendini dinle · Gece</a></li><li><a href="ekran/07-gunduz.png">Kayıt örneği · Gündüz</a></li><li><a href="ekran/07-gece.png">Kayıt örneği · Gece</a></li><li><a href="ekran/08-gunduz.png">Kaydı örnekle karşılaştır · Gündüz</a></li><li><a href="ekran/08-gece.png">Kaydı örnekle karşılaştır · Gece</a></li><li><a href="ekran/09-gunduz.png">Tur özeti · Gündüz</a></li><li><a href="ekran/09-gece.png">Tur özeti · Gece</a></li><li><a href="ekran/10-gunduz.png">Ses grupları · Gündüz</a></li><li><a href="ekran/10-gece.png">Ses grupları · Gece</a></li></ul></details>
+  </section>
+ </div>
+</main>
+<footer><details><summary>Ses kaynağı</summary>
+<p>Piper ar_JO-clartts-medium ile üretilen kayıtlarda telaffuz girdileri ve ses düzeyleri düzenlendi, dip sesi azaltıldı.</p>
+<p><a href="https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium">ClArTTS</a> · Ajinkya Kulkarni, Atharva Kulkarni, Sara Abedalmon'em Mohammad Shatnawi ve Hanan Aldarmaki · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></details></footer>
+</body></html>
