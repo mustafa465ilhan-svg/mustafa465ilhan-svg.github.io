@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <title>Habibi Arapça — Arapçayı Pamuk’la öğren</title>
+  <meta name="description" content="Türkçe anlatımlı kısa dersler, sesli diyaloglar ve günlük hayattan görevlerle A1’den C1’e Arapça öğren. Pamuk’la örnek dersi hemen dene.">
+  <link rel="help" title="Örnek seslerin kaynak bilgisi" type="text/plain" href="assets/KAYNAK.txt">
+  <link rel="icon" href="assets/simge.webp">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5.5 4.3c0-1.48 1.63-2.34 2.89-1.56l12.19 7.67c1.18.75 1.18 2.47 0 3.22L8.4 21.25c-1.27.8-2.9-.08-2.9-1.56z"/></symbol>
+  <symbol id="dinle" viewBox="0 0 24 24"><path d="M10.2 4.25 5.45 8H3.6A1.6 1.6 0 0 0 2 9.6v4.8A1.6 1.6 0 0 0 3.6 16h1.85l4.75 3.75q1.3.98 1.3-.8V5q0-1.7-1.3-.75Z" fill="currentColor" stroke="none"/><path d="M15.2 8.3a5.5 5.5 0 0 1 0 7.4m3.1-10.9a10 10 0 0 1 0 14.4" stroke-width="2.4"/></symbol>
+  <symbol id="indir-ok" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v3.2A2.8 2.8 0 0 0 6.8 21h10.4a2.8 2.8 0 0 0 2.8-2.8V15"/></symbol>
+  <symbol id="ok" viewBox="0 0 24 24"><path d="M4.5 12h15M13 5.5l6.5 6.5-6.5 6.5"/></symbol>
+  <symbol id="tik" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+  <symbol id="kapat" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="parla" viewBox="0 0 52 52"><path fill="currentColor" stroke="none" d="M24 4Q26-4 28 4C30 18 34 21 47 24Q56 26 47 28C34 31 30 34 28 48Q26 56 24 48C21 35 19 31 5 28Q-4 26 5 24C19 21 21 18 24 4"/></symbol>
+  <symbol id="hilal" viewBox="0 0 24 24"><path d="M20.75 14A9.1 9.1 0 0 1 10 3.25 9 9 0 1 0 20.75 14Z"/></symbol>
+  <symbol id="gunes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.6 1.6M18.4 18.4 20 20M4 20l1.6-1.6M18.4 5.6 20 4"/></symbol>
+</svg>
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header id="bas">
+  <div class="wrap bar">
+    <a class="logo" href="#bas"><img src="assets/simge.webp" width="46" height="46" alt=""><span>Habibi <b>Arapça</b></span></a>
+    <nav id="menu-list" aria-label="Ana menü">
+      <a href="#kesfet">Nasıl çalışır?</a>
+      <a href="#deneyim">Örnek ders</a>
+      <a href="#hayat">Yaşam görevleri</a>
+      <a href="#sorular">Sık sorulanlar</a>
+    </nav>
+    <div class="actions">
+      <button class="btn topbtn" data-get><svg><use href="#indir-ok"/></svg><span>Uygulamayı <span class="lower">indir</span></span></button>
+      <button id="toggle" aria-label="Menüyü aç" aria-controls="menu-list" aria-expanded="false"><svg><use href="#menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="icerik">
+  <section class="hero" aria-labelledby="baslik">
+    <div class="sky"></div>
+    <div class="wrap stage">
+      <div class="copy">
+        <h1 id="baslik">Arapçayı<br><em>Pamuk’la<svg aria-hidden="true" viewBox="0 0 300 28" preserveAspectRatio="none"><path fill="#ffaf23" d="M3 21Q55 0 157 2T298 17c5 3-6 5-12 4Q161 4 22 26C10 28-4 26 3 21Z"/></svg></em> öğren.</h1>
+        <p>Türkçe anlatımlı kısa dersler, sesli diyaloglar ve günlük hayattan görevlerle kendi hızında ilerle.</p>
+        <div class="ctas"><a class="btn primary" href="#deneyim"><svg><use href="#play"/></svg>Örnek dersi dene</a><a class="btn secondary" href="#kesfet">Nasıl çalışır?<svg><use href="#ok"/></svg></a></div>
+      </div>
+      <div class="mascot">
+        <img class="pamuk" src="assets/pamuk.webp" width="1024" height="1024" alt="Mavi tişörtlü, bir gözü mavi, diğeri bal rengi kedi Pamuk" fetchpriority="high">
+        <button class="hello" aria-label="Pamuk’un selamını dinle" data-sound="merhaba">
+          <span><svg><use href="#dinle"/></svg></span><b lang="ar" dir="rtl">مَرْحَبًا</b>
+        </button>
+        <svg class="spark sp1"><use href="#parla"/></svg><svg class="spark sp2"><use href="#parla"/></svg>
+        <svg class="spark sp3"><use href="#parla"/></svg><svg class="spark sp4"><use href="#parla"/></svg>
+      </div>
+    </div>
+    <svg class="coast" viewBox="0 0 1440 58" preserveAspectRatio="none" aria-hidden="true"><path d="M0 32Q168 -5 435 25T995 25Q1290 -8 1440 24V59H0Z"/></svg>
+  </section>
+  <section class="figures wrap" aria-label="Sayılarla Habibi Arapça">
+    <div><svg viewBox="0 0 64 64"><path fill="#73cbb8" d="m5 17 5-4 22 7 23-7 5 4v33c-10 0-18 1-28 6-7-5-18-7-27-6Z"/><path fill="#fff6d6" d="M10 10q11-1 22 6 9-7 23-6v34q-12 0-23 7-10-7-22-7Z"/><path d="M32 16v34M16 20l9 2.5m-9 5.5 9 2.5m14-8 9-2.5m-9 10.5 9-2.5"/></svg><p><strong>A1–C1</strong><span>Seviye aralığı</span></p></div>
+    <div><svg viewBox="0 0 64 64"><path d="m5 20 17-6 20 6 16-6v36l-16 6-20-6-17 6Z" fill="#bee5ff"/><path d="M22 14v36m20 6V20"/><path d="M12 43q1-12 15-5t22 2" stroke-dasharray="3 5"/><path fill="#ff8963" d="M27 16a12 12 0 1 1 24 0c0 7-12 19-12 19S27 23 27 16Z"/><circle cx="39" cy="16" r="4" fill="white"/></svg><p><strong>68</strong><span>Ünite</span></p></div>
+    <div><svg viewBox="0 0 64 64"><rect x="9" y="13" width="34" height="43" rx="6" transform="rotate(-16 26 34)" fill="#ffe4a3"/><rect x="22" y="9" width="34" height="45" rx="6" transform="rotate(10 39 31.5)" fill="#ffc14e"/><path d="M45 22c-7-4-15 3-6 8m6-1c-16 2-16 15 0 15" stroke-width="3.2"/></svg><p><strong>5.031</strong><span>Kelime</span></p></div>
+    <div><svg viewBox="0 0 64 64"><path fill="#acdccb" d="M39 27h10a10 10 0 0 1 10 10v4q0 7-7 9l1 8-11-7H31a10 10 0 0 1-10-10v-9Z"/><path fill="#ffac89" d="M17 8h16a12 12 0 0 1 12 12v5a12 12 0 0 1-12 12H23L11 45l2-9Q5 33 5 25v-5A12 12 0 0 1 17 8Z"/><path d="M17 22h.2m8.1 0h.2m8.1 0h.2" stroke-linecap="round" stroke-width="4"/></svg><p><strong>64</strong><span>Yaşam görevi</span></p></div>
+  </section>
+  <section id="kesfet" class="how wrap section">
+    <div class="device-bg"><div class="disc"></div>
+      <div class="phone"><img src="assets/yol-gunduz.webp" width="700" height="1515" id="map" alt="Amman’da ders duraklarını ve ünite sandığını gösteren gündüz haritası" loading="lazy"></div>
+      <div class="theme" role="group" aria-label="Harita teması"><button data-theme="gunduz" aria-pressed="true"><svg><use href="#gunes"/></svg>Gündüz</button><button data-theme="gece" aria-pressed="false"><svg><use href="#hilal"/></svg>Gece</button></div>
+    </div>
+    <div class="guide"><span class="kicker">Nasıl çalışır?</span><h2>Haritada ilerle,<br>öğrendiğini kullan.</h2>
+      <ol class="steps">
+        <li><b>1</b><div><h3>Nereden başlayacağını seç</h3><p>Alfabeden başla ya da kısa bir seviye testiyle sana uygun üniteyi bul.</p></div></li>
+        <li><b>2</b><div><h3>Önce dinle, sonra sen söyle</h3><p>Bir kelimeyi kartta gör, sesini dinle. Yeni öğrendiğin ifadeyi bir diyalogda dene.</p></div></li>
+        <li><b>3</b><div><h3>Unutmadan tekrarla</h3><p>Haritadaki kısa tekrar duraklarında pratik yap. Zorlandığın kelimeleri kelime defterinde yeniden çalış.</p></div></li>
+      </ol>
+      <a class="text-link" href="#deneyim">Bir ders dene <svg><use href="#ok"/></svg></a>
+    </div>
+  </section>
+  <section id="deneyim" class="sample">
+    <div class="wrap lab">
+      <div class="intro"><span class="kicker">Örnek ders · A1</span><h2>Bir bardak çay <br>ister misin?</h2><p>İki içeceğin Arapçasını öğren, sonra siparişini ver. İfadeleri istediğin kadar dinleyebilirsin.</p></div>
+      <div class="game" id="game">
+        <div class="marks" aria-hidden="true"><i></i><i></i><i></i></div>
+        <section id="activity" aria-label="Ders" tabindex="-1"></section>
+        <noscript>Örnek dersi çalıştırmak için JavaScript’i aç.</noscript>
+      </div>
+    </div>
+  </section>
+  <section class="wrap section tasks" id="hayat">
+    <span class="kicker">Hayatta Kullan</span><h2>Her sahnede yeni bir görev.</h2>
+    <p>Bir görev seç, içindeki iki kelimeyi keşfet.</p>
+    <div id="task-list">
+      <button data-task="0"><img width="780" height="520" loading="lazy" src="assets/hayat-01.webp" alt="Çay sofrasını hazırlayan aile"><span>Evde herkesin bir işi var<svg><use href="#ok"/></svg></span></button>
+      <button data-task="1"><img width="780" height="520" loading="lazy" src="assets/hayat-03.webp" alt="Çarşıda alışveriş"><span>Çarşıdaki küçük alışveriş<svg><use href="#ok"/></svg></span></button>
+      <button data-task="2"><img width="780" height="523" loading="lazy" src="assets/hayat-07.webp" alt="Bahçedeki hayvanı keşfet"><span>Bahçenin yeni misafiri<svg><use href="#ok"/></svg></span></button>
+    </div>
+  </section>
+  <section id="sorular" class="wrap section faq">
+    <div><h2>Sık sorulanlar</h2><p>Başlamadan önce</p></div>
+    <div class="answers">
+      <details><summary>Arapça harfleri bilmiyorum. Başlayabilir miyim?</summary><p>Evet. Harflerin seslerini dinleyerek, şekillerini çizerek ve yan yana geldiklerinde nasıl okunduklarını görerek başlayabilirsin.</p></details>
+      <details><summary>Uygulama hangi seviyelere uygun?</summary><p>Türkçe açıklamalı dersler A1’den C1’e uzanır. Arapça biliyorsan kısa seviye testiyle başlangıç noktanı seçebilirsin. Uygulama 13 yaş ve üzeri içindir.</p></details>
+      <details><summary>Konuşma alıştırmaları nasıl çalışıyor?</summary><p>Diyalogları dinleyip kendi cevabını denersin. Bazı etkinliklerde, izin verirsen telefonun konuşmanı yazıya çevirir. Bu örnek ders mikrofonunu kullanmaz.</p></details>
+      <details><summary>İnternet bağlantısı gerekli mi?</summary><p>İlk giriş ve ilerlemeni cihazlar arasında eşitlemek için internet gerekir. Bazı metinlerin ve diyalogların sesleri ilk dinleyişinde indirilir.</p></details>
+      <details><summary>Uygulamayı nasıl edinebilirim?</summary><p>Habibi Arapça şu anda Android için kapalı testte. <button class="inline" data-get>Kurulum seçeneklerine bak.</button></p></details>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap bottom"><a class="logo" href="#bas"><img width="40" height="40" alt="" src="assets/simge.webp"><span>Habibi <b>Arapça</b></span></a><div><a href="https://mustafa465ilhan-svg.github.io/habibi-arapca-indir/#gizlilik">Gizlilik politikası</a><a href="https://mustafa465ilhan-svg.github.io/habibi-arapca-indir/#hesap-silme">Hesap silme</a><a href="#bas">Başa dön</a></div></div></footer>
+<dialog id="pop" aria-labelledby="poptitle"><div class="dlg"><button class="x" aria-label="Kapat"><svg><use href="#kapat"/></svg></button><div id="popbody"></div></div></dialog>
+<div role="status" id="error" hidden></div>
+<script src="site.js"></script>
+</body>
+</html>

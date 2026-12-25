@@ -1,0 +1,5 @@
+Habibi Arapça · 26 örnekten seçilen beş kayıt (a–e), normal ve yavaş sürüm. Piper ar_JO-clartts-medium ile seslendirilmiştir. Dip uğultusu azaltılmış, yavaş örneklerde ses perdesi korunmuştur.
+https://huggingface.co/rhasspy/piper-voices/tree/main/ar/ar_JO/clartts/medium
+ClArTTS (2023) — Ajinkya Kulkarni, Atharva Kulkarni, Sara Abedalmon'em Mohammad Shatnawi, Hanan Aldarmaki
+https://www.isca-archive.org/interspeech_2023/kulkarni23_interspeech.html
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
